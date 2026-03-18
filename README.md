@@ -44,6 +44,6 @@
 
 ###
 
-<img src="https://raw.githubusercontent.com/krithic616/krithic616/output/snake.svg" alt="Snake animation" />
+
 
 ###
